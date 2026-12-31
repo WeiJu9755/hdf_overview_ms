@@ -330,11 +330,11 @@ $list_view=<<<EOT
 				<th class="text-center text-nowrap vmiddle" style="width:5%;padding: 10px;background-color: #CBF3FC;">案件種類</th>
 				<th class="text-center text-nowrap vmiddle th-stack" style="width:8%;background-color: #CBF3FC;"><div>建商單位</div><div>營造商單位</div></th>
 				<th class="text-center text-nowrap vmiddle th-stack" style="width:2%;background-color: #CBF3FC;"><div>業主</div><div>業主</div></th>
-				<th class="text-center text-nowrap vmiddle" style="width:8%;padding: 10px;background-color: #CBF3FC;">工程名稱</th>
+				<th class="text-center text-nowrap vmiddle" style="width:14%;padding: 10px;background-color: #CBF3FC;">工程名稱</th>
 				<th class="text-center text-nowrap vmiddle" style="width:5%;padding: 10px;background-color: #CBF3FC;">承攬模式</th>
 				<th class="text-center text-nowrap vmiddle" style="width:5%;padding: 10px;background-color: #CBF3FC;">所屬公司</th>
 				<th class="text-center text-nowrap vmiddle" style="width:5%;padding: 10px;background-color: #CBF3FC;">經辦人員</th>
-				<th class="text-center text-nowrap vmiddle" style="width:7%;padding: 10px;background-color: #CBF3FC;">合約承攬建物棟數</th>
+				<th class="text-center text-nowrap vmiddle" style="width:14%;padding: 10px;background-color: #CBF3FC;">合約承攬<br>建物棟數</th>
 				<th class="text-center text-nowrap vmiddle th-stack" style="width:5%;background-color: #CBF3FC;"><div>志特編號</div><div>合約號碼</div></th>
 				<th class="text-center text-nowrap vmiddle" style="width:8%;padding: 10px;background-color: #CBF3FC;">工地地址</th>
 				<th class="text-center text-nowrap vmiddle" style="width:8%;padding: 10px;background-color: #CBF3FC;">工地google定位網址</th>
@@ -505,7 +505,7 @@ $list_view
 				if (aData[4] != null && aData[4] != "")
 					construction_id = aData[4];
 
-				$('td:eq(5)', nRow).html( '<div class="d-flex justify-content-center align-items-center size12 text-center" style="height:auto;min-height:32px;">'+construction_id+'</div>' );
+				$('td:eq(5)', nRow).html( '<div class="d-flex justify-content-center align-items-center size12 text-center" style="height:auto;min-height:32px;min-width:15.5em;">'+construction_id+'</div>' );
 
 				//承攬模式
 				var ContractingModel = "";
@@ -550,7 +550,7 @@ $list_view
 				if (buildings_contract != "" || buildings_contract2 != "" || std_layer_floor != "" || roof_protrusion_floor != "")
 					show_buildings = buildings_contract2 + ' / ' + std_layer_floor + '；' + roof_protrusion_floor + '、' + buildings_contract;
 
-				$('td:eq(9)', nRow).html( '<div class="d-flex justify-content-center align-items-center text-center size12 text-nowrap" style="height:auto;min-height:32px;">'+show_buildings+'</div>' );
+				$('td:eq(9)', nRow).html( '<div class="d-flex justify-content-center align-items-center text-center size12" style="height:auto;min-height:32px;min-width:15.5em;white-space:normal;overflow-wrap:anywhere;">'+show_buildings+'</div>' );
 
 				//志特編號 / 合約號碼
 				var geto_no = isEmpty(aData[34]) ? "" : '<span class="size12 text-nowrap">'+aData[34]+'</span>';
